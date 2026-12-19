@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python caches / temp files
+__pycache__/
+*.py[cod]
+*.tmp
+*.log.tmp
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Datasets and caches (tf_flowers lives in ~/tensorflow_datasets, never commit it)
+tensorflow_datasets/
+data/
+*.tfrecord*
+
+# Streamlit secrets / local config
+.streamlit/secrets.toml
+.env
+*.pem
+*.key
+
+# Local-only working files
+test_images/
+results/fast_mode/*.keras
